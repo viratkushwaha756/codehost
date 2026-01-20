@@ -1,0 +1,81 @@
+.page-title {
+  background: #f5f5f5;
+  background-size: cover;
+  padding: 20px 0px;
+  text-align: center;
+  color: #3e3e3e;
+  position: relative;
+}
+
+.page-title h1 {
+  margin: 0;
+  font-size: 23px;
+  z-index: 99;
+  position: relative;
+  font-weight: 700;
+}
+
+.filter-sidebar {
+  background: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.filter-sidebar h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #029036;
+}
+
+.filter-group {
+  margin-bottom: 20px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+.property-listing {
+  min-height: 400px;
+}
+
+.pagination-listing ul {
+  display: inline-block;
+  text-align: center;
+  width: 100%;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.pagination-listing ul li {
+  display: inline-block;
+  margin: 0 5px;
+}
+
+.pagination-listing ul li a,
+.pagination-listing ul li button {
+  color: #039036;
+  padding: 0.5rem 0.65rem;
+  text-decoration: none;
+  border: 1px solid #039036;
+  display: block;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pagination-listing ul li a:hover,
+.pagination-listing ul li button:hover,
+.pagination-listing ul li.active a,
+.pagination-listing ul li.active button {
+  color: #fff;
+  text-decoration: none;
+  background-color: #039036;
+  border-color: #039036;
+}
+

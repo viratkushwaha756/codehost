@@ -1,0 +1,142 @@
+/* =======================
+   TOP BAR
+======================= */
+.topbar {
+  padding: 8px 0;
+  background: navy;
+  font-size: 14px;
+}
+
+.contact-information {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-information li {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+.contact-information li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* =======================
+   USER LOGIN
+======================= */
+.user-login {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-login li {
+  display: inline-block;
+  margin-left: 12px;
+}
+
+.user-login li a,
+.user-login li button {
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* =======================
+   HEADER
+======================= */
+.header {
+  padding: 15px 0;
+  background: #f8c1d9; /* LIGHT PINK */
+}
+
+.logo {
+  max-height: 50px;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar-light .navbar-nav .nav-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  padding: 8px 14px;
+  border-radius: 4px;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+  background: #f48fb1;
+  color: #fff;
+}
+
+.navbar-nav li {
+  margin-left: 10px;
+}
+
+/* =======================
+   ICON COLORS
+======================= */
+.icon-red {
+  color: #e90101;
+}
+
+.icon-light {
+  color: #fff;
+}
+
+/* =======================
+   TOP BAR LOGIN / REGISTER BUTTON DESIGN
+   (ADDED - NO ORIGINAL CODE CHANGED)
+======================= */
+.user-login li a,
+.user-login li button {
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  transition: all 0.3s ease;
+}
+
+/* LOGIN BUTTON */
+.user-login li:first-child a {
+  background: transparent;
+}
+
+/* REGISTER BUTTON */
+.user-login li:last-child a {
+  background: #ff4081;
+  border-color: #ff4081;
+  color: #fff;
+}
+
+/* HOVER EFFECT */
+.user-login li a:hover,
+.user-login li button:hover {
+  background: #fff;
+  color: navy;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.7);
+  transform: translateY(-1px);
+}
+
+/* ACTIVE EFFECT */
+.user-login li a:active,
+.user-login li button:active {
+  transform: scale(0.96);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .user-login li {
+    margin-left: 6px;
+  }
+
+  .user-login li a {
+    padding: 5px 12px;
+    font-size: 13px;
+  }
+}
